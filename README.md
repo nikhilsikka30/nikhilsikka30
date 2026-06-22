@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hey, I'm Nikhil 👋
 
-<!--
-**nikhilsikka30/nikhilsikka30** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build software that solves real-world problems.
 
-Here are some ideas to get you started:
+Currently exploring the intersection of **AI, automation, and scalable product engineering**. I enjoy building systems that can handle growth, making complex workflows simple, and turning ideas into products people love to use.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💡 Interests:
+- Agentic AI & LLM Applications
+- Backend Engineering
+- System Design
+- Cloud & DevOps
+- Data Platforms
+
+🛠️ Building, learning, and shipping every day.
+
+Outside of work, I love discovering new food spots, travelling, and capturing stories through photography.
+
+Always open to interesting conversations and collaborations.
